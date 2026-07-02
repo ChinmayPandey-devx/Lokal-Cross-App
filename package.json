@@ -2,7 +2,7 @@
   "name": "lokal",
   "private": true,
   "version": "0.0.0",
-  "homepage": "https://ChinmayPandey-devx.github.io/Lokal-Nudges",
+  "homepage": "https://ChinmayPandey-devx.github.io/Lokal-Cross-App",
   "type": "module",
   "scripts": {
     "dev": "vite",
